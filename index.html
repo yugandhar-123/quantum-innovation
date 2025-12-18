@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Innovation - Next-Gen Cybersecurity & AI Solutions</title>
+    <meta name="description" content="Leading cybersecurity and AI automation solutions provider in Saudi Arabia, supporting Vision 2030 with 24/7 SOC, compliance, and enterprise security.">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-shield-halved"></i>
+                    <span>Quantum Innovation</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slider -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="hero-slide active">
+                <div class="hero-bg" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                <div class="container">
+                    <div class="hero-content">
+                        <span class="tagline">Next-Gen Cybersecurity</span>
+                        <h1 class="hero-title">Innovating Cyber Defense for the Digital Era</h1>
+                        <p class="hero-description">Delivering advanced cyber protection built to defend your business, safeguard critical systems, and maintain resilience in a rapidly transforming digital world.</p>
+                        <div class="hero-buttons">
+                            <a href="#services" class="btn btn-primary">Discover Our Solutions</a>
+                            <a href="#contact" class="btn btn-outline">Get Started Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="hero-slide">
+                <div class="hero-bg" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                <div class="container">
+                    <div class="hero-content">
+                        <span class="tagline">Empowering Vision 2030</span>
+                        <h1 class="hero-title">AI-Powered Security for Saudi Arabia's Digital Future</h1>
+                        <p class="hero-description">Transform your operations with intelligent automation and enterprise-grade security—protecting your business while driving Vision 2030's digital transformation goals.</p>
+                        <div class="hero-buttons">
+                            <a href="#services" class="btn btn-primary">Explore AI Solutions</a>
+                            <a href="#contact" class="btn btn-outline">Contact Us Today</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+            <button class="slider-btn prev-btn" id="prevSlide" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-btn next-btn" id="nextSlide" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        
+        <!-- Slider Dots -->
+        <div class="slider-dots" id="sliderDots"></div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-shield-check"></i>
+                    <div>
+                        <h3 class="stat-number" data-target="500">0</h3>
+                        <p>Projects Secured</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h3>24/7</h3>
+                        <p>Threat Monitoring</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <div>
+                        <h3 class="stat-number" data-target="1000">0</h3>
+                        <p>Professionals Trained</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-award"></i>
+                    <div>
+                        <h3 class="stat-number" data-target="25">0</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Us Section -->
+    <section class="about-section section-padding" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">about us</span>
+                <h2 class="section-title">Your Trusted Partner in Cybersecurity & AI Innovation</h2>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="about-text">At Quantum Innovation, we deliver comprehensive cybersecurity solutions and intelligent automation that protect your digital assets while driving business transformation. Born from the merger of two cybersecurity leaders, we're uniquely positioned at the intersection of security and AI—ensuring your innovations are protected and your operations are optimized.</p>
+                    <p class="about-text">Proudly supporting Vision 2030, we're building Saudi Arabia's cybersecurity-ready, AI-enabled workforce for the digital economy.</p>
+                    
+                    <div class="feature-points">
+                        <div class="feature-point">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Proactive Threat Detection</span>
+                        </div>
+                        <div class="feature-point">
+                            <i class="fas fa-check-circle"></i>
+                            <span>AI-Enhanced Security Operations</span>
+                        </div>
+                        <div class="feature-point">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Expert 24/7 Support Team</span>
+                        </div>
+                    </div>
+                    
+                    <div class="about-contact">
+                        <div class="contact-info">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+966 XX XXX XXXX</span>
+                        </div>
+                        <a href="#about" class="btn btn-secondary">More About Us</a>
+                    </div>
+                </div>
+                
+                <div class="about-feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h3>24/7 Threat Detection and Response</h3>
+                    <p>Round-the-clock cybersecurity monitoring and AI-powered threat intelligence, safeguarding your business with real-time detection and rapid response capabilities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section section-padding" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">our services</span>
+                <h2 class="section-title">End-to-End Cybersecurity & Automation Solutions</h2>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Security Operations Center</h3>
+                    <p>Always-on protection with 24/7 monitoring, AI-enhanced threat detection, and expert response teams safeguarding your business around the clock.</p>
+                    <div class="service-link">
+                        <a href="#contact">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3>GRC & Compliance</h3>
+                    <p>Navigate NCA, SAMA, ISO 27001, and SADIA requirements with expert guidance—ensuring Vision 2030 compliance while strengthening your security posture.</p>
+                    <div class="service-link">
+                        <a href="#contact">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI Automation Systems</h3>
+                    <p>Transform operations with AI chatbots, voice assistants, and intelligent automation—delivering 24/7 customer service while driving Vision 2030's digital economy goals.</p>
+                    <div class="service-link">
+                        <a href="#contact">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Enterprise Security Solutions</h3>
+                    <p>Comprehensive protection from endpoint to cloud—deploying next-gen firewalls, EDR/XDR, zero trust architecture supporting Saudi Arabia's digital infrastructure development.</p>
+                    <div class="service-link">
+                        <a href="#contact">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Penetration Testing & Red Team</h3>
+                    <p>Find vulnerabilities before attackers do with comprehensive penetration testing, red team exercises, and social engineering assessments.</p>
+                    <div class="service-link">
+                        <a href="#contact">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Cybersecurity Training</h3>
+                    <p>Build Vision 2030's cyber-ready workforce with globally recognized certifications—CISSP, CISA, CISM, CEH, and specialized AI security programs.</p>
+                    <div class="service-link">
+                        <a href="#contact">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="experience-badge">
+                <i class="fas fa-award"></i>
+                <div>
+                    <h4>25+ Years</h4>
+                    <p>Building Saudi Arabia's cybersecurity excellence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section section-padding" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">our features</span>
+                <h2 class="section-title">Leading Cybersecurity Solutions for Every Threat</h2>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card" data-aos="zoom-in">
+                    <div class="feature-icon-wrapper">
+                        <div class="radar-icon">
+                            <div class="radar-circle-outer"></div>
+                            <div class="radar-circle-middle"></div>
+                            <div class="radar-circle-inner"></div>
+                            <div class="radar-line"></div>
+                            <i class="fas fa-crosshairs"></i>
+                        </div>
+                    </div>
+                    <h3>Real-Time Threat Intelligence</h3>
+                    <p>Instantly detect and neutralize threats with AI-powered behavioral analytics, ensuring your systems are always protected from sophisticated cyberattacks and zero-day exploits.</p>
+                </div>
+                
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="feature-icon-wrapper">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <h3>Multi-Layered Malware Protection</h3>
+                    <p>Proactively prevent, detect, and eliminate malware at every entry point with next-gen antivirus, EDR/XDR, and AI-powered threat prevention safeguarding all digital assets.</p>
+                </div>
+                
+                <div class="feature-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="feature-icon-wrapper">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Always-On Security Operations</h3>
+                    <p>Round-the-clock expert monitoring, automated response, and continuous threat hunting providing immediate action to keep your business secure at all times.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section section-padding" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">our project</span>
+                <h2 class="section-title">Showcasing Our Latest Cybersecurity & AI Projects</h2>
+            </div>
+            
+            <!-- Project Filter -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="security">Security Operations</button>
+                <button class="filter-btn" data-filter="compliance">Compliance</button>
+                <button class="filter-btn" data-filter="ai">AI Automation</button>
+                <button class="filter-btn" data-filter="offensive">Offensive Security</button>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card" data-category="security">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="SOC Implementation">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project Details</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Security Operations</span>
+                        <h3>Enterprise SOC Implementation for Financial Sector</h3>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-category="compliance">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&h=400&fit=crop" alt="Compliance Framework">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project Details</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Compliance Excellence</span>
+                        <h3>NCA ECC-2 Framework Compliance & Certification</h3>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&h=400&fit=crop" alt="AI Chatbot">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project Details</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">AI Automation</span>
+                        <h3>AI-Powered Customer Service Transformation</h3>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-category="offensive">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&h=400&fit=crop" alt="Penetration Testing">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project Details</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Offensive Security</span>
+                        <h3>Comprehensive Red Team Assessment for Healthcare</h3>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="projects-banner">
+                <span class="banner-tag">Supporting Vision 2030's Digital Transformation</span>
+                <h2>Explore Our Success Stories Across Saudi Arabia</h2>
+                <p>Safeguarding the Kingdom's Digital Future Against Evolving Threats</p>
+                <a href="#projects" class="btn btn-light">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">why choose us</span>
+                <h2 class="section-title">Crafting Stronger Security & Smarter Automation for Every Business</h2>
+            </div>
+            
+            <div class="why-choose-grid">
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Advanced Cybersecurity & AI Solutions</h3>
+                    <p>End-to-end protection combining enterprise security, intelligent automation, and 24/7 monitoring to defend against evolving threats while optimizing operations.</p>
+                </div>
+                
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Premium Technology Partnerships</h3>
+                    <p>Strategic collaborations with industry leaders—Cisco, Fortinet, Symantec, Microsoft—delivering cutting-edge security tools and AI platforms for superior protection.</p>
+                </div>
+                
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-flag"></i>
+                    </div>
+                    <h3>Empowering Saudi Arabia's Digital Future</h3>
+                    <p>Committed partner in Vision 2030, developing the Kingdom's cybersecurity-ready, AI-enabled workforce through world-class training, advanced technologies, and strategic digital transformation initiatives.</p>
+                </div>
+            </div>
+            
+            <div class="counter-stats">
+                <div class="counter-item">
+                    <i class="fas fa-award"></i>
+                    <h3 class="counter-number" data-target="25">0</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="counter-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h3 class="counter-number" data-target="500">0</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="counter-item">
+                    <i class="fas fa-users"></i>
+                    <h3 class="counter-number" data-target="1000">0</h3>
+                    <p>Saudi Professionals Trained</p>
+                </div>
+                <div class="counter-item">
+                    <i class="fas fa-star"></i>
+                    <h3>Vision 2030</h3>
+                    <p>Committed Partner</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Approach Section -->
+    <section class="security-approach-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our security</span>
+                <h2 class="section-title">Securing Every Layer of Your Digital World</h2>
+            </div>
+            
+            <div class="security-grid">
+                <div class="security-pillar">
+                    <div class="pillar-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Advanced Threat Intelligence Systems</h3>
+                    <p>Intelligent AI-powered systems identify risks early, correlate security events in real-time, and strengthen protection across your entire digital environment with predictive analytics.</p>
+                </div>
+                
+                <div class="security-center">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=500&h=500&fit=crop" alt="Security Operations Center">
+                </div>
+                
+                <div class="security-pillar">
+                    <div class="pillar-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Digital Identity Protection Solutions</h3>
+                    <p>Multi-layered identity safeguards prevent unauthorized access and credential misuse, maintaining security across essential business platforms, cloud services, and critical data systems.</p>
+                </div>
+                
+                <div class="security-pillar">
+                    <div class="pillar-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>Holistic Cyber Risk Governance</h3>
+                    <p>Structured governance frameworks identify vulnerabilities early, ensure regulatory compliance, and fortify security across every digital layer with comprehensive risk management effectively.</p>
+                </div>
+            </div>
+            
+            <div class="additional-security">
+                <div class="security-feature">
+                    <i class="fas fa-shield-check"></i>
+                    <div>
+                        <h4>Cybersecurity Assurance</h4>
+                        <p>We protect systems, infrastructure, and sensitive data from unauthorized access, cyber threats, and vulnerabilities using defense-in-depth strategies and continuous monitoring.</p>
+                    </div>
+                </div>
+                <div class="security-feature">
+                    <i class="fas fa-lock"></i>
+                    <div>
+                        <h4>Data Access Control</h4>
+                        <p>Ensuring only authorized users access critical data through role-based permissions, multi-factor authentication, and preventing unauthorized file duplication or exfiltration.</p>
+                    </div>
+                </div>
+                <div class="security-feature">
+                    <i class="fas fa-network-wired"></i>
+                    <div>
+                        <h4>Network Shielding</h4>
+                        <p>We safeguard your network infrastructure by detecting suspicious activity, blocking unauthorized access attempts, and preventing potential cyber threats before they cause damage.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Plans Section -->
+    <section class="pricing-section section-padding" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">pricing plan</span>
+                <h2 class="section-title">Flexible Cybersecurity Solutions for Every Business Need</h2>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Basic Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-icon">
+                        <i class="fas fa-shield"></i>
+                    </div>
+                    <h3>Essential Protection Package</h3>
+                    <div class="price">Custom Pricing</div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Security Operations Monitoring</li>
+                        <li><i class="fas fa-check"></i> Vulnerability Assessment (Quarterly)</li>
+                        <li><i class="fas fa-check"></i> Email & Endpoint Protection</li>
+                        <li><i class="fas fa-check"></i> Basic Incident Response Support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline-dark">Get Started</a>
+                </div>
+                
+                <!-- Standard Plan (Featured) -->
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="pricing-icon">
+                        <i class="fas fa-shield-check"></i>
+                    </div>
+                    <h3>Comprehensive Security Suite</h3>
+                    <div class="price">Custom Pricing</div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 24/7 SOC Monitoring & Response</li>
+                        <li><i class="fas fa-check"></i> Advanced Threat Intelligence</li>
+                        <li><i class="fas fa-check"></i> Compliance Management (NCA/ISO)</li>
+                        <li><i class="fas fa-check"></i> Managed Detection & Response (MDR)</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Get Started</a>
+                </div>
+                
+                <!-- Premium Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Enterprise Security + AI Automation</h3>
+                    <div class="price">Custom Pricing</div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Full Enterprise Security Stack</li>
+                        <li><i class="fas fa-check"></i> AI Automation & Integration</li>
+                        <li><i class="fas fa-check"></i> Dedicated Security Team</li>
+                        <li><i class="fas fa-check"></i> Red Team & Penetration Testing</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline-dark">Get Started</a>
+                </div>
+            </div>
+            
+            <div class="pricing-benefits">
+                <div class="benefit-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Free security assessment & consultation</span>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Transparent pricing with no hidden fees</span>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Flexible contracts—scale as you grow</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">testimonials</span>
+                <h2 class="section-title">What Our Clients Say About Us</h2>
+            </div>
+            
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonials-wrapper">
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="company-logo">
+                                <i class="fas fa-building"></i>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"Quantum Innovation transformed our security posture completely. Their 24/7 SOC and threat intelligence helped us achieve NCA ECC-2 compliance while reducing security incidents by 80%. As a Vision 2030 initiative, their expertise in Saudi regulations was invaluable!"</p>
+                        <div class="testimonial-author">
+                            <h4>Mohammed Al-Rahman</h4>
+                            <p>IT Security Director, Leading Financial Institution</p>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="company-logo">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"The AI automation solutions from Quantum Innovation revolutionized our customer service. We now handle 500+ inquiries daily with instant responses, 24/7 availability, and our team focuses on strategic work instead of repetitive tasks."</p>
+                        <div class="testimonial-author">
+                            <h4>Sarah Al-Mansour</h4>
+                            <p>Chief Operations Officer, Healthcare Technology Provider</p>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="company-logo">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"Working with Quantum Innovation was seamless from day one. They implemented our ISO 27001 ISMS, trained our team in line with Vision 2030 workforce development goals, and achieved certification on the first audit. Their knowledge of Saudi regulations and international standards is exceptional."</p>
+                        <div class="testimonial-author">
+                            <h4>Dr. Khalid Ibrahim</h4>
+                            <p>CTO, National Infrastructure Project</p>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="company-logo">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"The penetration testing and red team exercises revealed vulnerabilities we never knew existed. Quantum Innovation didn't just identify issues—they provided practical remediation plans and helped us implement them. True partners in security."</p>
+                        <div class="testimonial-author">
+                            <h4>Fatima Al-Zahrani</h4>
+                            <p>Security Manager, E-Commerce Platform</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-controls">
+                <button class="testimonial-btn prev" id="prevTestimonial"><i class="fas fa-chevron-left"></i></button>
+                <button class="testimonial-btn next" id="nextTestimonial"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            
+            <div class="support-cta-box">
+                <h3>If you have any questions or need help, contact our team.</h3>
+                <div class="support-contact">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+966 XX XXX XXXX</span>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expert Team Section -->
+    <section class="team-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Expert team</span>
+                <h2 class="section-title">Meet Our Cybersecurity & AI Experts</h2>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.LmARmCqZvPIGnfhRzkJC7AHaE8?pid=Api&P=0&h=180" alt="Ahmed Al-Qureshi">
+                    </div>
+                    <div class="team-info">
+                        <h3>Ahmed Al-Qureshi</h3>
+                        <p class="team-title">Chief Security Officer</p>
+                        <p class="team-certs">CISSP, CISM</p>
+                        <a href="#" class="view-profile">View Profile <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.mNWIMJQDAO0GRczkTI9ecQHaEX?pid=Api&P=0&h=180" alt="Noura Al-Sayed">
+                    </div>
+                    <div class="team-info">
+                        <h3>Noura Al-Sayed</h3>
+                        <p class="team-title">Lead Cybersecurity Analyst</p>
+                        <p class="team-certs">CEH, GCIH</p>
+                        <a href="#" class="view-profile">View Profile <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.W98GnAAEAkG-F6UATSoTzgHaE8?pid=Api&P=0&h=180" alt="Omar Abdullah">
+                    </div>
+                    <div class="team-info">
+                        <h3>Omar Abdullah</h3>
+                        <p class="team-title">Incident Response Specialist</p>
+                        <p class="team-certs">GCFA, GREM</p>
+                        <a href="#" class="view-profile">View Profile <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="team-card">
+                    <div class="team-image">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.Q7-1Ug20K3G-5L2p1dpjAQHaEp?pid=Api&P=0&h=180" alt="Layla Hassan">
+                    </div>
+                    <div class="team-info">
+                        <h3>Layla Hassan</h3>
+                        <p class="team-title">AI Solutions Architect</p>
+                        <p class="team-certs">AWS Certified, Azure AI</p>
+                        <a href="#" class="view-profile">View Profile <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Box Section -->
+    <section class="cta-box-section" id="contact">
+        <div class="cta-background" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&h=600&fit=crop');"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2>Secure Saudi Arabia's Digital Future with Vision 2030-Aligned Solutions!</h2>
+                <div class="cta-options">
+                    <div class="cta-option">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Get Contact Now</h4>
+                            <a href="tel:+966XXXXXXXX">+966 XX XXX XXXX</a>
+                        </div>
+                    </div>
+                    <div class="cta-option">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Send E-mail</h4>
+                            <a href="mailto:info@quantuminnovation.sa">info@quantuminnovation.sa</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">faq</span>
+                <h2 class="section-title">Cybersecurity Questions Answered Clearly</h2>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-image">
+                    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=500&h=600&fit=crop" alt="Security Professional">
+                </div>
+                
+                <div class="faq-content">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What is cybersecurity and why does my business need it?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Cybersecurity protects your systems, networks, and data from cyber threats like hacking, ransomware, and data breaches. In today's digital world, businesses face constant attacks—from small phishing attempts to sophisticated nation-state threats. Without proper cybersecurity, you risk data loss, financial damage, regulatory penalties, and reputational harm. Quantum Innovation provides comprehensive protection to ensure business continuity and compliance.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How can Quantum Innovation help with Saudi regulations (NCA, SAMA)?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We specialize in Saudi regulatory compliance—NCA frameworks (ECC-1, ECC-2, CCC, CSCC, OTCC), SAMA Cybersecurity Framework, and SADIA requirements. As a Vision 2030-aligned partner, our experts provide gap assessments, implementation roadmaps, policy development, technical controls, and audit preparation. We ensure you meet all regulatory requirements while strengthening your security posture, keeping you ahead of changing regulations and supporting the Kingdom's digital transformation goals.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What are AI automation solutions and how do they benefit my business?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>AI automation uses intelligent agents—chatbots, voice assistants, email agents, and workflow automation—to handle repetitive tasks automatically. Benefits include 24/7 customer service, 90% faster response times, 70% cost reduction, zero missed leads, and freed-up staff for strategic work. Quantum Innovation implements secure AI solutions that integrate seamlessly with your systems while maintaining data protection and privacy compliance.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How does 24/7 SOC monitoring work and what's included?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Our Security Operations Center (SOC) provides round-the-clock monitoring by expert analysts using advanced SIEM platforms, AI-powered threat detection, and threat intelligence. We continuously analyze security events, detect anomalies, investigate alerts, respond to incidents, hunt for hidden threats, and provide monthly reports. You get enterprise-grade protection without building an in-house security team—we become your security operations arm.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Blog Posts Section -->
+    <section class="blog-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">latest post</span>
+                <h2 class="section-title">Latest Insights from Our Cybersecurity Experts</h2>
+            </div>
+            
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&h=400&fit=crop" alt="Vision 2030">
+                        <div class="blog-date">
+                            <span>15</span>
+                            <p>Dec</p>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>How Vision 2030 is Shaping Saudi Arabia's Cybersecurity Landscape</h3>
+                        <p>Exploring NCA's evolving frameworks and how Saudi organizations can align with Vision 2030's digital transformation goals...</p>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1535378620166-273708d44e4c?w=600&h=400&fit=crop" alt="AI Automation">
+                        <div class="blog-date">
+                            <span>12</span>
+                            <p>Dec</p>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>How AI Automation Reduces Customer Service Costs by 70%</h3>
+                        <p>Real-world case studies showing how intelligent automation transforms business operations...</p>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&h=400&fit=crop" alt="Penetration Testing">
+                        <div class="blog-date">
+                            <span>08</span>
+                            <p>Dec</p>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Why Every Business Needs Regular Penetration Testing</h3>
+                        <p>Discover how penetration testing identifies vulnerabilities before attackers exploit them...</p>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-halved"></i>
+                        <span>Quantum Innovation</span>
+                    </div>
+                    <p>Leading cybersecurity and AI automation solutions provider in Saudi Arabia, proudly supporting Vision 2030.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Security Operations</a></li>
+                        <li><a href="#services">GRC & Compliance</a></li>
+                        <li><a href="#services">AI Automation</a></li>
+                        <li><a href="#services">Training</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +966 54 XXX YYYY</li>
+                        <li><i class="fas fa-envelope"></i> info@quantuminnovation.sa</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Riyadh, Saudi Arabia</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Quantum Innovation. All rights reserved. | Supporting Vision 2030</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="index.js"></script>
+</body>
+</html>>
